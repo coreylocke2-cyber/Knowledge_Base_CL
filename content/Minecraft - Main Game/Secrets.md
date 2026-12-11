@@ -1,0 +1,24 @@
+---
+title: Secrets
+Date: 12/10/2026
+---
+
+
+Minecraft contains many secrets through outs its world, told through complex ways that players have been trying to put together since the beginning of the inkling that there were other builders before ourselves that existed in the world.
+
+## Structures
+
+The world is covered in structures; Ship wreaks, Strongholds, Deseret and Jungle Temples, all telling a story of the people who had once inhabited the world and left behind parts of them. In these individual buildings are pieces that either tell of others, or show the existence of them through the riches they had left behind for the lucky looter to think twice about grabbing.
+
+#### Villages
+
+Villages are places inhabited by Villagers, a strange docile species that seem humanoid but are distinctly not. The villages contain, many facets of medieval life such as blacksmiths, librarians, and farmers, all of which you can trade with for a primary currency of emeralds.
+
+#### Ocean Monument 
+
+The Ocean Monument is a structure submerged in water, and only found in deep ocean biomes. The monument contains gold and many other riches, but the most notable detail about the structure is the blocks that it's made up of and the mobs that protect it. These creatures and blocks hold secrets of their own, 
+
+
+# Related Content
+
+A lot of Structures spawn in specific [[Biomes]].

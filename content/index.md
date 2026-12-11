@@ -1,12 +1,14 @@
 ---
 title: Completing a Project
+Date: 12/10/2026
 ---
-# Completing A Project
+# Minecraft - A Microsoft Title
 
+Minecraft was once a term for a single game developed by a single creator before it was passed of to the company Mojang which continued to add more and more to the game. Creating a story, developing a larger franchise, and making a community that would welcome everyone with open arms.
 
 ## Main Categories
-[[Time-Management/index|Time Management]]
-[[Starting-the-Project/index|Starting the Project]]
-[[Roles-and-Workflow/index|Roles and Workflow]]
-[[Brainstorming/index|Brainstorming]]
-[[Resources/index|Resources]]
+[[Games/index|Games]]
+[[Getting Started/index|Getting Started]]
+[[Minecraft - Main Game/index|Minecraft: The Game that Started it]]
+[[Minecraft Outside of Minecraft/index|Minecraft Outside of Minecraft]]
+[[Support/index|Support]]
