@@ -1,8 +1,7 @@
 ---
-title: Completing a Project
+title: Minecraft - A Name Turned Title
 Date: 12/10/2026
 ---
-# Minecraft - A Microsoft Title
 
 Minecraft was once a term for a single game developed by a single creator before it was passed of to the company Mojang which continued to add more and more to the game. Creating a story, developing a larger franchise, and making a community that would welcome everyone with open arms.
 
