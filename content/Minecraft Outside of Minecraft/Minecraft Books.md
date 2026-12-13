@@ -3,11 +3,11 @@ title: Minecraft Books
 Date: 12/10/2026
 ---
 
-Throughout the years Minecraft has persisted through many forms of media, one of the many forms being books. Minecraft has made both novels, guide books, and adventurer style guide books that have become a part of the community. 
+Throughout the years Minecraft has persisted through many forms of media, one of the many forms being books. Minecraft has made both novels, guide books, and adventurer style bestiaries  that have become a part of the community. 
 
 ## The Novels 
 
-Minecraft has a collect of novel books that follow a group of character through the world of Minecraft, specifically the Minecraft Dungeons franchise, Regular Minecraft with added features, and a plethora of other tales that make the world even more fleshed out.
+Minecraft has a collect of novel books that follow a group of character through the world of Minecraft, specifically within the Minecraft Dungeons franchise, regular Minecraft with added features, and a plethora of other tales that make the world even more fleshed out.
 
 ![[Novel.jpg|Image of the Minecraft Novels]]
 
