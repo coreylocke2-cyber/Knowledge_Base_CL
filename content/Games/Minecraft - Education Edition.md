@@ -21,7 +21,7 @@ Soon after the game was recognized, it was able to introduce education edition w
 
 This made it easier for it to be implemented in schools, even allowing science teachers to teach kids about creating ecosystems and learn about creating chemicals; in a say way of course.
 
-![[MC_Education.jpg]]
+![[MC_Education.jpg|Image of the Minecraft Education Edition game cover.]]
 
 ## Related Content
 

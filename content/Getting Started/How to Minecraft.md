@@ -9,7 +9,7 @@ Getting started in the game will be jarring at first as it is with playing any n
 
 When you first load in the game many believe that the first thing you should do is observe the UI of the game. 
 
-![[MC_Ui.jpg]]
+![[MC_Ui.jpg|Image of the player User Interface with number points directed to the Crosshair, Armor Bar, Health Bar, Experience Bar, Inventory, Hunger bar, and the Held Item. ]]
 
 1. The Crosshair is where the player is looking
 2. The armor bar is how protected the plater is against attacks (A full bar does not mean full protection but it does block a large amount of damage.)

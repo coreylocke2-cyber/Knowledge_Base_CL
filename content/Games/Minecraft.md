@@ -14,7 +14,7 @@ Finally, the Adventure mode that the game has to offer is one almost solely mean
 
 Minecraft is a game that allows for wide ranges of creativity, supplying an almost never ending supply of viable resources to use and an outlet to utilize.
 
-![[Minecraft.jpg]]
+![[Minecraft.jpg|Image of the Full Minecraft Game Cover.]]
 
 ## Related Content
 

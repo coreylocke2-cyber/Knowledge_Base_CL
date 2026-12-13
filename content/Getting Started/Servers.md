@@ -13,15 +13,15 @@ To join servers you must first obtain the server's address. This is how the seve
 
 After obtaining the the Server Address, you then open the game and click the multiplayer button. 
 
-![[SV_1.jpg]]
+![[SV_1.jpg|Image of the Opening Minecraft Screen]]
 
 After clicking the button you will then be taken to a page that allows you to view multiple servers that are available or that have already been added to the server list. 
 
-![[SV_2.jpg]]
+![[SV_2.jpg|Image of the Minecraft Multiplayer Screen]]
 
 For a consistent way to access the server without having to consistently put in the address it's recommended that you select add server, hence it will add it to the list of accessible servers until deletion or otherwise.
 
-![[SV_3.jpg]]
+![[SV_3.jpg|Image of the screen to add a Server to the Server list]]
 
 You then apply the server address into the named box under any name you want. Its recommended that you copy and paste the server address to ensure that it's correct, if you are not able to either take a photo of the address and copy the address into the line from there or use a pen and paper. 
 

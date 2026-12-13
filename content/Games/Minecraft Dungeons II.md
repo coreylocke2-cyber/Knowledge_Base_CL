@@ -17,7 +17,7 @@ Minecraft Dungeons 2 continues the world of Minecraft dungeons after the fall of
 
 Souls, the life blood of a monster that infects the caves of Minecraft and as a source of power in Minecraft Dungeons is used by these Illagers to do this, opening a new dimension to a plane of existence called the sift where these souls seem to originate.
 
-![[MC_Dungeons_2.jpg]]
+![[MC_Dungeons_2.jpg|Image of the Minecraft Dungeons 2 game cover.]]
 
 ## Related Content
 

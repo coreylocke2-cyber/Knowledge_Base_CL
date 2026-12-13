@@ -7,5 +7,6 @@ Date: 12/10/2026
 [Minecraft](https://www.minecraft.net/en-us)
 [Minecraft Merchandise](https://minecraftshop.com/?utm_source=minecraft.net&utm_medium=referral&utm_campaign=mc-net-nav&utm_content=mc-net-nav)
 [Existing Games](https://www.minecraft.net/en-us)
+[Minecraft Wiki](https://minecraft.wiki)
 
 Most of this was done through the Information that I had already known.

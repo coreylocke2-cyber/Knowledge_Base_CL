@@ -14,9 +14,13 @@ The world is covered in structures; Ship wreaks, Strongholds, Deseret and Jungle
 
 Villages are places inhabited by Villagers, a strange docile species that seem humanoid but are distinctly not. The villages contain, many facets of medieval life such as blacksmiths, librarians, and farmers, all of which you can trade with for a primary currency of emeralds.
 
+![[village.jpg|Image of a common Plains Village]]
+
 #### Ocean Monument 
 
-The Ocean Monument is a structure submerged in water, and only found in deep ocean biomes. The monument contains gold and many other riches, but the most notable detail about the structure is the blocks that it's made up of and the mobs that protect it. These creatures and blocks hold secrets of their own, 
+The Ocean Monument is a structure submerged in water, and only found in deep ocean biomes. The monument contains gold and many other riches, but the most notable detail about the structure is the blocks that it's made up of and the mobs that protect it. Guardians, Elder Guardians, and blocks that pulsate with the power of the sea itself.
+
+![[ocean_monument.jpg|Image of an Ocean Monmument out of Water]]
 
 
 # Related Content

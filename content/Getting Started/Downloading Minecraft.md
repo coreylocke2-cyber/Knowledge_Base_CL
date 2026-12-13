@@ -10,7 +10,7 @@ Downloading Minecraft on a phone or similar devices such as a tablet or other ha
 
 The only thing you have to do is open the app store on the device and purchase the game. Ensure that funds are accessible and that the app being purchased is the official game. 
 
-![[Mc_PocketED_AppS.webp]]
+![[Mc_PocketED_AppS.webp| The Minecraft Pocket Edition game in the Appstore]]
 
 ### Console/ Bedrock Edition
 
@@ -22,7 +22,7 @@ This is also simple, simply purchase the game via the console's shop.
 
 To download Minecraft on a Computer you must first purchase the game through the website of the game.
 
-![[Games.jpg]]
+![[Games.jpg|Minecraft's Game Page Which Displays Most of their Games]]
 
 You would then select the game that you would want to download and pay for it before the file for the launcher is downloaded to your computer. After that, you click the downloaded folder and run the program that its packaged in, selecting the preferred options before the Launcher for the game is stored onto your computer. 
 

@@ -9,8 +9,8 @@ They attempt to win the contest with a build that Jessie chooses, but they are s
 
 The game is a collaboration between Telltale Games and Minecraft, making a point and click style game that makes you feel like your choices and decisions matter in a world where Monsters take control of the night and your best friends are the only ones who you can confide in.
 
-![[MC_TT.jpg]]
+![[MC_TT.jpg| Image of the Minecraft Story Mode game cover.]]
 
 ## Related Content
 
-Minecraft Story mode is made in relation to the game [[Minecraft]]
+Minecraft Story mode is made in relation to the game [[Minecraft]], encompassing similar styles and 
