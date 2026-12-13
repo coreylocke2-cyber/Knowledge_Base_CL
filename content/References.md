@@ -9,4 +9,3 @@ Date: 12/10/2026
 [Existing Games](https://www.minecraft.net/en-us)
 [Minecraft Wiki](https://minecraft.wiki)
 
-Most of this was done through the Information that I had already known.

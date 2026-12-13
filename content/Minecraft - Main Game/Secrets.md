@@ -22,7 +22,13 @@ The Ocean Monument is a structure submerged in water, and only found in deep oce
 
 ![[ocean_monument.jpg|Image of an Ocean Monmument out of Water]]
 
+## Music Disk
 
+The Music disk themselves are bits of Music created to make the game a more enjoyable experience aside from two of the disk; specifically 11 and 5. 
+
+Both of these disk are seemed to be more like recordings of people who had once lived in the world of Minecraft going through situations that are less than favorable, making such an abrupt change to the game that its almost blatant that the game is trying to show you that there is more to it than it displays.
+
+![[discs.jpg|Image of the Discs Minecraft has, all named individually.]]
 # Related Content
 
 A lot of Structures spawn in specific [[Biomes]].
